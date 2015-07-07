@@ -2,7 +2,7 @@ Welcome to the studyflashcard wiki!
 
 ## 참고 사이트들
 * 정리가 잘된 ionic framework - http://ionicframework.com/docs/components
-  * angular 기반이기도 하고 짱임!!!!
+  * MIT, angular 기반이기도 하고 짱임!!!!
 * 아이폰 스타일의 framework7 - http://www.idangero.us/framework7
-  * 그럭저럭 훌륭하지만 ionic에 비하면 example등이 부족...
+  * MIT, 그럭저럭 훌륭하지만 ionic에 비하면 example등이 부족...
 * 심플한 스타일의 아이콘 (MIT) - http://ionicons.com/
